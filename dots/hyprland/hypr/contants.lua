@@ -8,12 +8,31 @@ return {
 	spacing = {
 		gap = 4,
 	},
+	-- monitors = {
+	-- 	left = {
+	-- 		name = "HDMI-A-1",
+	-- 		width = 1920,
+	-- 		height = 1080,
+	-- 		refresh = 144,
+	-- 		scale = 1.0,
+	-- 	},
+	-- 	center = {
+	-- 		name = "eDP-1",
+	-- 		width = 1920,
+	-- 		height = 1080,
+	-- 		refresh = 144,
+	-- 		scale = 1.0,
+	-- 	},
+	-- 	right = nil,
+	-- 	top = nil,
+	-- 	bottom = nil,
+	-- },
 	monitors = {
-		left = {
-			name = "HDMI-A-1",
-			width = 1920,
-			height = 1080,
-			refresh = 144,
+		right = {
+			name = "DP-3",
+			width = 2560,
+			height = 1440,
+			refresh = 59.95,
 			scale = 1.0,
 		},
 		center = {
@@ -23,7 +42,7 @@ return {
 			refresh = 144,
 			scale = 1.0,
 		},
-		right = nil,
+		left = nil,
 		top = nil,
 		bottom = nil,
 	},

@@ -16,6 +16,8 @@
     services.upower.enable = true;
     services.udisks2.enable = true;
 
+    security.polkit.enablePkexecWrapper = true;
+
     # since you installed Home Manager via its NixOS module and 'home-manager.useUserPackages' is enabled, you need to add
     environment.pathsToLink = [
       "/share/applications"
